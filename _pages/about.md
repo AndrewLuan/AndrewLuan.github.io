@@ -41,6 +41,12 @@ Denghong Luan, Yiheng Zhang, Chen Bin
 
 ---
 
+## Course Resources
+
+[**USTC DS Exam**](https://ustcdsexam.github.io/) aims to collect past exams and study materials for data science and artificial intelligence courses at USTC. [GitHub](https://github.com/ustcdsexam/ustcdsexam.github.io)
+
+---
+
 ## News
 
 | Date | Event |
